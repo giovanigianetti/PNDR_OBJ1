@@ -1,0 +1,50 @@
+{
+  "rows": 5571,
+  "unique_codmun": 5571,
+  "unique_codmun2": 5571,
+  "duplicate_codmun": 0,
+  "duplicate_codmun2": 0,
+  "territorial_matches": 5570,
+  "territorial_unmatched": 1,
+  "unmatched": [
+    {
+      "codmun2": "5101837",
+      "mun": "Boa Esperança do Norte (MT)",
+      "uf": "MT"
+    }
+  ],
+  "missing_by_indicator": {
+    "empregodez": 1,
+    "emprego_comrem": 1,
+    "remdez": 1,
+    "massadez": 1,
+    "ginidez": 1,
+    "varempregodez": 2,
+    "varremdez": 2,
+    "varmassadez": 2,
+    "vargini": 3,
+    "pop2025": 0,
+    "pop2022": 1,
+    "pop2022_pia": 1,
+    "p_pia2022": 1,
+    "pop2025_pia": 1,
+    "massapia": 2,
+    "p_emp": 2
+  },
+  "missing_anorais": 1,
+  "p_emp_over_100": 6,
+  "updated_at": "2026-07-24",
+  "pbf_rows": 5571,
+  "pbf_matches": 5571,
+  "pbf_unmatched": [],
+  "pbf_change_missing": [
+    {
+      "codmun": "510183",
+      "municipio": "Boa Esperança do Norte",
+      "uf": "MT"
+    }
+  ],
+  "brazil_pbf_2025": 48923630,
+  "brazil_ppbf_2025": 22.92352749277041,
+  "brazil_cpbf_2024_2025": -10.01784574967839
+}
